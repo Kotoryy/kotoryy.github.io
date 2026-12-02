@@ -75,3 +75,6 @@ img { max-width: 100%; height: auto; }
 :root{--bg:#F3EFE5;--surface:#FBF8F0;--text:#242C29;--muted:#626A60;--border:#C8CDBF;--accent:#345747;--code-bg:#E6E8DC;}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C2420;--surface:#26312B;--text:#E9E5D8;--muted:#B0B9AC;--border:#445248;--accent:#A6C5A9;--code-bg:#303D34;}}
 :root[data-theme="dark"]{--bg:#1C2420;--surface:#26312B;--text:#E9E5D8;--muted:#B0B9AC;--border:#445248;--accent:#A6C5A9;--code-bg:#303D34;}
+
+/* Consistent image corners, including future publications. */
+img { border-radius: 8px !important; }
