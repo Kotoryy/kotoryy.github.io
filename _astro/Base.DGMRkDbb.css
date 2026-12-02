@@ -47,3 +47,10 @@ main.wrap:has(.journal-home){max-width:1120px;padding-inline:24px;}
 .toc{background:transparent;border-width:1px 0;}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
 @media(max-width:700px){.journal-feature{grid-template-columns:1fr;gap:1.2rem;}.journal-feature-image{grid-row:1;}.journal-picks{grid-template-columns:1fr;gap:1.4rem;}.journal-picks article+article{border-left:0;border-top:1px solid var(--border);padding:1.4rem 0 0;}.journal-home .post-list{grid-template-columns:1fr;}.journal-home .topic-list{grid-template-columns:repeat(2,minmax(0,1fr));}.journal-masthead{padding:2rem 0 1.8rem;}main.wrap:has(.journal-home),.site-header .wrap,.site-footer .wrap{padding-inline:16px;}}
+
+/* Responsive image safety */
+img { max-width: 100%; height: auto; }
+.journal-feature > *, .journal-picks > article, .journal-home .post-list > li { min-width: 0; }
+.journal-feature-image, .journal-picks article > a { display: block; min-width: 0; }
+.journal-feature-image img, .journal-picks img { width: 100%; max-width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.journal-home { min-width: 0; overflow-wrap: anywhere; }
