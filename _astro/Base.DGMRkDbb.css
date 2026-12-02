@@ -70,3 +70,8 @@ img { max-width: 100%; height: auto; }
 .topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem;}
 .topic-list li{border:0;border-bottom:1px solid var(--border);border-radius:0;padding:.6rem 0;display:flex;justify-content:space-between;gap:.5rem;}
 @media(max-width:600px){.site-header nav{gap:.5rem 1rem;}.site-header .logo{font-size:1rem;}.logo:before{width:2rem;height:2rem;}.journal-section-head{align-items:flex-start;}}
+
+/* Oxford Library palette */
+:root{--bg:#F3EFE5;--surface:#FBF8F0;--text:#242C29;--muted:#626A60;--border:#C8CDBF;--accent:#345747;--code-bg:#E6E8DC;}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C2420;--surface:#26312B;--text:#E9E5D8;--muted:#B0B9AC;--border:#445248;--accent:#A6C5A9;--code-bg:#303D34;}}
+:root[data-theme="dark"]{--bg:#1C2420;--surface:#26312B;--text:#E9E5D8;--muted:#B0B9AC;--border:#445248;--accent:#A6C5A9;--code-bg:#303D34;}
