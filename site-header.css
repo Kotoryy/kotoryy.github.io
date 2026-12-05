@@ -6,3 +6,5 @@
 body{background:var(--bg);color:var(--text)}.site-header,.site-footer{background:var(--bg)}.site-header .logo:before{background-image:url("/favicon.svg?v=editorial-blue")!important}
 
 .site-header nav a[href="/featured/"]{display:none!important}
+
+.site-header .brand-name{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}.site-header .brand-name small{font:400 .72rem/1.35 system-ui,sans-serif;color:var(--muted);margin-top:.15rem}.site-header .logo{text-decoration:none!important}
