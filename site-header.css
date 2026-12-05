@@ -4,3 +4,5 @@
 @media(prefers-color-scheme:dark){:root:root:not([data-theme="light"]){--bg:#171D25!important;--surface:#222A35!important;--text:#EDF1F7!important;--muted:#AAB5C4!important;--border:#394657!important;--accent:#9BBEFF!important;--code-bg:#293546!important;color-scheme:dark}}
 :root:root[data-theme="dark"]{--bg:#171D25!important;--surface:#222A35!important;--text:#EDF1F7!important;--muted:#AAB5C4!important;--border:#394657!important;--accent:#9BBEFF!important;--code-bg:#293546!important;color-scheme:dark}
 body{background:var(--bg);color:var(--text)}.site-header,.site-footer{background:var(--bg)}.site-header .logo:before{background-image:url("/favicon.svg?v=editorial-blue")!important}
+
+.site-header nav a[href="/featured/"]{display:none!important}
